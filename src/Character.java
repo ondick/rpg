@@ -7,6 +7,7 @@ public class Character {
      inventory (ArrayList<String>) */
 
 
+
     // 🎓 ZÁKLAD 2: konstruktor
     // nastav jméno a vytvoř prázdný inventář
     public Character(String name) {
